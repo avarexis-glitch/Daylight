@@ -1,0 +1,13 @@
+*.exe
+*.pdb
+*.zip
+*.log
+*.tmp
+*.user
+*.json
+!docs/feed.example.json
+/test-output/
+/bin/
+/obj/
+/.vs/
+Thumbs.db

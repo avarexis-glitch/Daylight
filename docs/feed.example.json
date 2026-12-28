@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "updated": "2026-12-28T08:00:00.0000000+01:00",
+  "brief": [
+    "Your design studio starts at 09:00 tomorrow. Pack the swatches and leave time for lunch with Alex."
+  ],
+  "events": [
+    {
+      "title": "Design studio",
+      "start": "2026-12-29T09:00:00.0000000+01:00",
+      "end": "2026-12-29T10:00:00.0000000+01:00",
+      "source": "Sample"
+    },
+    {
+      "title": "Lunch with Alex",
+      "start": "2026-12-29T12:00:00.0000000+01:00",
+      "end": "2026-12-29T13:00:00.0000000+01:00",
+      "source": "Sample"
+    },
+    {
+      "title": "Revision: Colour theory",
+      "start": "2026-12-29T16:00:00.0000000+01:00",
+      "end": "2026-12-29T17:00:00.0000000+01:00",
+      "source": "Sample"
+    },
+    {
+      "title": "Exam - Visual design",
+      "start": "2027-01-03T10:00:00.0000000+01:00",
+      "end": "2027-01-03T11:00:00.0000000+01:00",
+      "source": "Sample"
+    }
+  ],
+  "mail": [
+    {
+      "subject": "Workshop materials for Thursday",
+      "account": "School",
+      "from": "Studio",
+      "date": "2026-12-28T15:00:00.0000000+01:00",
+      "url": null
+    },
+    {
+      "subject": "Weekend cycling route",
+      "account": "Personal",
+      "from": "Alex",
+      "date": "2026-12-28T14:00:00.0000000+01:00",
+      "url": null
+    },
+    {
+      "subject": "Your exhibition tickets",
+      "account": "iCloud",
+      "from": "Gallery",
+      "date": "2026-12-28T12:00:00.0000000+01:00",
+      "url": null
+    }
+  ]
+}
